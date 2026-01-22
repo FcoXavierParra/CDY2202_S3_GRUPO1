@@ -1,0 +1,6 @@
+AWS RDS
+Name:CDY2202-database-1
+user: admin
+password: CDY2202_Admin
+port: 3306
+Punto de Enlace: cdy2202-database-1.c9fyfmu1b9p8.us-east-1.rds.amazonaws.com 
